@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="solana-cpi-safety-skill — a Claude Code skill that detects and prevents the four Solana CPI vulnerability classes">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1117"/>
+      <stop offset="1" stop-color="#161B22"/>
+    </linearGradient>
+    <linearGradient id="sol" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9945FF"/>
+      <stop offset="1" stop-color="#14F195"/>
+    </linearGradient>
+    <linearGradient id="solVert" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9945FF"/>
+      <stop offset="1" stop-color="#14F195"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="340" fill="url(#bg)"/>
+  <rect x="0" y="0" width="8" height="340" fill="url(#sol)"/>
+
+  <!-- Shield motif (right side) -->
+  <g transform="translate(960, 70)">
+    <path d="M 120 12 L 220 48 L 220 130 C 220 180 175 215 120 235 C 65 215 20 180 20 130 L 20 48 Z"
+          fill="none" stroke="url(#sol)" stroke-width="3"/>
+    <path d="M 82 122 L 110 150 L 165 92"
+          fill="none" stroke="#14F195" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="120" y="285" text-anchor="middle"
+          font-family="ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, monospace"
+          font-size="15" fill="#6E7681">CPI SAFETY</text>
+  </g>
+
+  <!-- Title -->
+  <text x="64" y="130"
+        font-family="ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, monospace"
+        font-size="50" font-weight="700" fill="#E6EDF3">solana-cpi-safety-skill</text>
+
+  <!-- Tagline -->
+  <text x="64" y="180"
+        font-family="ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, monospace"
+        font-size="23" fill="#8B949E">Detect and prevent the four Solana CPI vulnerability classes.</text>
+  <text x="64" y="214"
+        font-family="ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, monospace"
+        font-size="23" fill="#8B949E">First-class coverage of return-data spoofing.</text>
+
+  <!-- Win pill -->
+  <g transform="translate(64, 250)">
+    <rect width="700" height="48" rx="24" fill="#161B22" stroke="url(#sol)" stroke-width="1.5"/>
+    <circle cx="28" cy="24" r="7" fill="#14F195"/>
+    <text x="50" y="30"
+          font-family="ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, monospace"
+          font-size="18" font-weight="600" fill="#E6EDF3">1st Place</text>
+    <text x="168" y="30"
+          font-family="ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, monospace"
+          font-size="18" fill="#8B949E">Superteam Brasil &#183; 329 submissions &#183; 400 USDG</text>
+  </g>
+</svg>
